@@ -120,7 +120,7 @@ Develop a pattern printing program (pyramid, diamond)
 Create a program to reverse a number
 
 
-_Day 4_
+_Day 5_
 
 Title : Arrays and Strings		
 
