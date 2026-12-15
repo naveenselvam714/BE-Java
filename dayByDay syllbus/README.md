@@ -48,17 +48,17 @@ Concepts: Data Types and Operations
 
 Task:
 
-Create variables of all primitive types and print their values
+        Create variables of all primitive types and print their values
 
-Write a program demonstrating type casting (implicit and explicit)
+        Write a program demonstrating type casting (implicit and explicit)
 
-Build a program that calculates area and perimeter of a rectangle
+        Build a program that calculates area and perimeter of a rectangle
 
-Create a program to swap two numbers without using a third variable
+        Create a program to swap two numbers without using a third variable
 
-Develop a program to check if a number is even or odd
+        Develop a program to check if a number is even or odd
 
-Write a program to find the largest of three numbers
+        Write a program to find the largest of three numbers
 
 
 _Day 3_
@@ -77,17 +77,17 @@ Concepts:  Decision Making in Java
 
 Task:
 
-Write a program to determine if a year is leap year
+        Write a program to determine if a year is leap year
 
-Create a grade calculator using if-else statements
+        Create a grade calculator using if-else statements
 
-Build a simple menu-driven program using switch-case
+        Build a simple menu-driven program using switch-case
 
-Develop a program to find the quadrant of a coordinate point
+        Develop a program to find the quadrant of a coordinate point
 
-Create a program to check if a character is vowel or consonant
+        Create a program to check if a character is vowel or consonant
 
-Write a program to determine the largest of four numbers
+        Write a program to determine the largest of four numbers
 
 _Day 4_
 
