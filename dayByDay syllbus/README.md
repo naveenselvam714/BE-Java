@@ -120,6 +120,39 @@ Develop a pattern printing program (pyramid, diamond)
 Create a program to reverse a number
 
 
+_Day 4_
+
+Title : Arrays and Strings		
+
+Concepts: Working with Arrays and Strings
+
+    Array declaration, initialization, and manipulation
+
+    Multi-dimensional arrays
+
+    String class and its methods
+
+    String comparison and manipulation
+
+    StringBuilder and StringBuffer
+
+
+Task:
+
+Write a program to find the largest element in an array
+
+Create a program to sort an array in ascending order
+
+Develop a program to search for an element in an array
+
+Write a program to count vowels and consonants in a string
+
+Create a program to check if a string is palindrome
+
+Build a program to reverse words in a sentence
+
+
+
 
 
 
