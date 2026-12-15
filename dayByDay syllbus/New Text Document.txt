@@ -1,0 +1,7 @@
+1. Write a program demonstrating type casting (implicit and explicit)
+
+2. Write a program to determine if a year is leap year
+
+3. Develop a program to find the quadrant of a coordinate point
+
+4. Create a program to check if a character is vowel or consonant
