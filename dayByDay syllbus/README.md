@@ -50,7 +50,7 @@ Task:
 
         Create variables of all primitive types and print their values.
 
-       * Write a program demonstrating type casting (implicit and explicit)
+       Write a program demonstrating type casting (implicit and explicit)
 
         Build a program that calculates area and perimeter of a rectangle.
 
@@ -85,7 +85,7 @@ Task:
 
     *  Develop a program to find the quadrant of a coordinate point
 
-      *  Create a program to check if a character is vowel or consonant
+        Create a program to check if a character is vowel or consonant
 
        Write a program to determine the largest of four numbers
 
@@ -107,7 +107,7 @@ Concepts: Iteration in Java
 
 Task :
 
-Print multiplication table for a given number
+* Print multiplication table for a given number
 
 Find factorial of a number using different loop types
 
