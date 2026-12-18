@@ -6,6 +6,8 @@ class reverse {
 
         Scanner sc = new Scanner(System.in);
 
+        
+
         System.out.print("Enter number: ");
         int n = sc.nextInt();
 
