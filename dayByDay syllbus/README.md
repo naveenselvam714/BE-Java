@@ -109,11 +109,11 @@ Task :
 
 * Print multiplication table for a given number
 
-Find factorial of a number using different loop types
+* Find factorial of a number using different loop types
 
 Create a program to print Fibonacci series
 
-Write a program to check if a number is prime
+* Write a program to check if a number is prime
 
 Develop a pattern printing program (pyramid, diamond)
 
