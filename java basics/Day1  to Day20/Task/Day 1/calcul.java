@@ -17,6 +17,8 @@ public class calcul {
 
         switch (choice)
         
+        }
+        
 
         System.out.println("Sum = " + sum);
 
